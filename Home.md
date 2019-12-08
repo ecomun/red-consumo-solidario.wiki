@@ -2,4 +2,7 @@
 
 ## [Herramientas](./herramientas)
 
+## [Funciones deseadas](./funciones)
+
+## [Wirefranes](./wireframes)
 
