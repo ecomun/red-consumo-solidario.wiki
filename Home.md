@@ -1,5 +1,5 @@
 # red-consumo-solidario wiki!
 
-## [Herramientas](./herramientas.md)
+## [Herramientas](./herramientas)
 
 
