@@ -4,5 +4,7 @@
 
 ## [Funciones deseadas](./funciones)
 
+## [Entidades](./entidades)
+
 ## [Wirefranes](./wireframes)
 
